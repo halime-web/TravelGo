@@ -1,0 +1,49 @@
+body {
+  background: #f5f8f6;
+  color: #17352e;
+  min-height: 100vh;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #163e35;
+  text-decoration: none;
+}
+.brand img { width: 40px; height: 40px; border-radius: 10px; }
+.brand span { color: #16856e; }
+.brand b { color: #163e35; }
+.hero {
+  background: linear-gradient(120deg, #0d594d, #247e65);
+  color: #fff;
+  border-radius: 20px;
+}
+.hero h1 { font-weight: 800; letter-spacing: -.045em; }
+.card {
+  border: 1px solid #dce9e2;
+  border-radius: 16px;
+  overflow: hidden;
+  height: 100%;
+  background: #fff;
+}
+.flag {
+  height: 128px;
+  width: 100%;
+  object-fit: contain;
+  background: #edf4f0;
+  padding: 12px;
+}
+.card-title { font-weight: 750; }
+.card-body p { margin-bottom: 4px; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #bd7925; outline-offset: 3px; }
+@media (max-width: 576px) {
+  header.container { padding-left: 12px; padding-right: 12px; }
+  .hero { border-radius: 14px; }
+  .hero h1 { font-size: 2rem; }
+  .brand { font-size: 1.25rem; }
+  .brand img { width: 36px; height: 36px; }
+  #install { width: 100%; }
+}
